@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        /* === Asosiy sahifa uslubi === */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e093c, #3d0b64);
+  color: #ffffff;
+}
+
+/* === Markazdagi konteyner === */
+.container {
+  width: 420px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* === Sarlavha === */
+h1 {
+  font-size: 26px;
+  color: #d8b4fe;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #e9d5ff;
+}
+
+/* === Tugmalar umumiy ko‘rinishi === */
+button {
+  background-color: #7e22ce;
+  border: none;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  transition: 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #9333ea;
+  transform: scale(1.03);
+}
+
+/* === Savollar joyi === */
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* === Variant tugmalari === */
+.option {
+  background-color: rgba(126, 34, 206, 0.2);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  color: #f5f3ff;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.option:hover {
+  border-color: #d8b4fe;
+  background-color: rgba(147, 51, 234, 0.3);
+}
+
+/* === Yashirish uchun === */
+.hidden {
+  display: none;
+}
+
+/* === Animatsiya === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Natija qismi === */
+#result-screen p {
+  font-size: 18px;
+  color: #e9d5ff;
+  margin-bottom: 10px;
+}
+
+/* === Telefon ekranlar uchun moslashuv === */
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 15px;
+  }
+}
+
+    </style>
+</body>
+</html>
